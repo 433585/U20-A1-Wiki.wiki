@@ -1,5 +1,5 @@
 # IT Security Policy
-filler text
+
 //// Needs editing !!!!!
 
 Training our employees correctly is vital to prevent breaches of our system, while not all of them may be intentional breaches such as those committed by cybercriminals, untrained employees may fall victim to things such as phishing, which the process of using social engineering to manipulate victims into voluntarily submitting confident information, we can mitigate these by employing the following measures.
