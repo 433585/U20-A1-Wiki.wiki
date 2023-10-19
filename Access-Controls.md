@@ -17,4 +17,4 @@ Rather than a system containing a general policy to decide user permissions, RBA
 
 ### Discretionary Access Control (DAC)
 
-Unlike Mandatory Access Control, Discretionary Access Control provides users an amount of control over their data. Data owners are able to define permissions for other users and groups.
+Unlike Mandatory Access Control, Discretionary Access Control provides users an amount of control over their data. Data owners are able to define permissions for other users and groups. This means that users have the power to determine who has access to their resources and what can be done with them rather than pre-constructed rules.
