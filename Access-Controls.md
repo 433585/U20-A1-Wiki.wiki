@@ -12,6 +12,7 @@ One way to restrict access to resources is through mandatory access control, whi
 
 Rather than a system containing a general policy to decide user permissions, RBAC is a type of access control that grants user permissions based on their decided roles within organizations. It is typically utilized within large commercial and government organizations due to its ability to facilitate security with a large population of users without complications.
 ![image](https://github.com/433585/U20-A1-Wiki/assets/112941899/ce623941-1dea-4f70-8f7e-d0805f74ad5a)
+_([Source: Role-Based Access Control](https://en.wikipedia.org/wiki/File:Role-based_access_control.jpg)_
 
 
 
