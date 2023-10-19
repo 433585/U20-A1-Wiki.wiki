@@ -10,7 +10,7 @@ One way to restrict access to resources is through mandatory access control, whi
 
 ### Role-Based Access Control (RBAC)
 
-
+![Diagram](https://en.wikipedia.org/wiki/Role-based_access_control#/media/File:Role-based_access_control.jpg)
 
 Filler Text
 
