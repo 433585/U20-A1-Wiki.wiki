@@ -1,8 +1,6 @@
 # Access controls
 
-Filler Text
-
-
+Access controls refer to the users able to access and make significant changes to the operating system of a device
 
 
 ### Mandatory Access Control (MAC)
