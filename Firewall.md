@@ -1,5 +1,5 @@
 # Firewall
-Filler Text
+
 //// needs editing !!!!!
 1. Most organizations initially block all access by default.
 2. Regularly audit firewall rules and policies.
