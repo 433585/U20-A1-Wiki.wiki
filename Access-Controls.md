@@ -14,10 +14,6 @@ Rather than a system containing a general policy to decide user permissions, RBA
 ![image](https://github.com/433585/U20-A1-Wiki/assets/112941899/ce623941-1dea-4f70-8f7e-d0805f74ad5a)
 
 
-Filler Text
 
 ### Discretionary Access Control (DAC)
 
-
-
-Filler Text
