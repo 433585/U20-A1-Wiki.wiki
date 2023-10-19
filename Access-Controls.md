@@ -5,7 +5,7 @@ Access controls refer to the security features that define any users able to acc
 
 ### Mandatory Access Control (MAC)
 
-filler Text
+One way to restrict access to resources is through mandatory access control, which is based on the sensitivity of the information contained in the resource and the user's permission to access it.
 
 
 ### Role-Based Access Control (RBAC)
