@@ -1,2 +1,2 @@
 # Drive Imaging
-filler text
+Drive imaging is a technique used in order to create a complete copy of a storage device. This technique often results in a compressed file format which are likely to be stored on external drives or in the cloud due to their considerable size.
