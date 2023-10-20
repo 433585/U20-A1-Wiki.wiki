@@ -1,4 +1,4 @@
 # Drive Mapping
-A mapped drive is a shortcut do a drive on a different PC. In Windows, the primary drive is assigned the letter 'C'.When new disks, optical discs or SSDs  are implemented, the Operating System assigns the drive mappings the next available letter in alphabetical order. These drives open as if they are average local hard drives despite being physically stored in an alternate location.
+A mapped drive is a shortcut do a drive on a different PC. In Windows, the primary drive is assigned the letter 'C'. When new disks, optical discs or SSDs  are implemented, the Operating System assigns the drive mappings the next available letter in alphabetical order. These drives open as if they are average local hard drives despite being physically stored in an alternate location.
 
-Drive mapping would be useful in a company's IT System due to
+Drive mapping would be useful in a company's IT System due to the fact that mapped drives are ideal for storing large files, or large groups of files, in a location that has greater hard drive capacity as they provide the appearance that the data is stored locally on your computer. An IT System may require  that all required individuals have the same way to access shared resources. This consistency aids in preserving file and data access consistency throughout the company.
