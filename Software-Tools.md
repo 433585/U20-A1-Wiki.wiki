@@ -1,5 +1,4 @@
 ## VNC software 
-### Radmin
 ### Remote Desktop
 
 ## Network monitoring software 
@@ -17,9 +16,8 @@ By having a system backup, you can assure that the project can be brought back t
 ### Report Forms
 
 ## Windows trouble-shooter 
-
 ### Removing Viruses
 
 ## SFC
-### DISM
+
 
