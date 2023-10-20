@@ -1,6 +1,6 @@
 # Antivirus
 
-Installing Antivirus software onto a system will help mitigate the risk of a virus/malware from infiltrating systems, this will need to be regularly updated and maintained to ensure the software has the most up to date systems, ensuring any new and advanced threats will be detected and blocked. This is a necessity to ensure devices remain safe, we can schedule this to run at pre-determined times to reduce load.
+Installing Antivirus software onto a system will help mitigate the risk of a virus/malware from infiltrating systems, this will need to be regularly updated and maintained to ensure the software has the most up to date systems, ensuring any new and advanced threats will be detected and blocked. This is a necessity to ensure devices remain safe, a schedule can be implemented for this action to run at pre-determined times to reduce load.
 
 Antivirus software is used to protect computer systems and networks from malware. Antivirus software detects known malware signatures or behavioural patterns that point to potentially dangerous activities by scanning files and system memory. Software used for financial transfers depends on the reliability of its files and code. Any tampering with the code or project files, or any unauthorized alterations to them, may result in vulnerabilities or hampered functionality. Antivirus software can keep an eye out for any unauthorized changes in the development environment, ensuring that the code and data are safe and unaltered.
 
