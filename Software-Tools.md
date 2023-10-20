@@ -4,7 +4,7 @@
 
 ## Network monitoring software 
 ### Monitoring Traffic
-### IP Address Management
+
 ### Backing-up and Restoring
 
 When in charge of guarding sensitive financial information, it is very important to have backups in order to prevent any unforseen events that may lead to data loss. Code and other project files are frequently modified and updated when creating software. There is a chance of losing crucial data that is essential to the project in the case of unintentional deletion, corruption, or hardware failure. 
@@ -17,11 +17,7 @@ By having a system backup, you can assure that the project can be brought back t
 ### Report Forms
 
 ## Windows trouble-shooter 
-### Restoro
-### System Mechanic – fix damaged registry’s
-### Dll
-### Defrag
-### Chk/scandisk
+
 ### Removing Viruses
 
 ## SFC
