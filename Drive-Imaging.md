@@ -7,4 +7,4 @@ Drive images would be useful within a company's IT system as it could be necessa
 
 [(Source: GoodFirms)](https://www.goodfirms.co/disk-imaging-software/blog/useful-free-open-source-disk-imaging-software)
 
-Above is a diagram illustrating how data is turned into a compressed copy.
+_Above is a diagram illustrating how data is turned into a compressed copy._
