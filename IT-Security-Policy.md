@@ -1,8 +1,6 @@
 # IT Security Policy
 
-//// Needs editing !!!!!
-
-Training  employees correctly is vital to prevent breaches of an IT computer system, while not all of them may be intentional breaches such as those committed by cybercriminals, untrained employees may fall victim to things such as phishing, which the process of using social engineering to manipulate victims into voluntarily submitting confident information, we can mitigate these by employing the following measures.
+Training  employees correctly is vital to prevent breaches of an IT computer system, although not all of them may be intentional breaches such as those committed by cybercriminals, untrained staff members could become targets of scams like phishing, which is a social engineering technique used to trick victims into willingly providing sensitive information. These risks can be reduced by implementing the following countermeasures.
 
 * 	Security training- It is important to train employees to recognize how suspicious behaviour can be a sign of social engineering and phishing such misspelt words or malicious email addresses, another thing we can train them in is ensuring that they use strong passwords and not to reuse passwords.
 * 	Security policies- If an intrusion is discovered, a company must have procedures in place that enable their IT team to respond quickly. Educating staff members on what to do and who to contact in the event of a breach will also increase the likelihood that any systems will sustain the least amount of damage because it is critical to address problems as soon as a system has been compromised.
