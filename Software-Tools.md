@@ -1,14 +1,16 @@
 ## VNC software 
 ### Remote Desktop
 
+Remote Desktop is a tool that is used to access a PC from a remote location, this may be useful in case a user needs to use their personal home computer to access their work desktop, in the event of illness or other unforeseen events. Using remote desktop software they are able to access and run updates, complete work and move data between the home and work computers.
+
 ## Network monitoring software 
 ### Monitoring Traffic
 
 ### Backing-up and Restoring
 
-When in charge of guarding sensitive financial information, it is very important to have backups in order to prevent any unforseen events that may lead to data loss. Code and other project files are frequently modified and updated when creating software. There is a chance of losing crucial data that is essential to the project in the case of unintentional deletion, corruption, or hardware failure. 
+When in charge of guarding sensitive financial information, it is very important to have backups in order to prevent any unforeseen events that may lead to data loss. Code and other project files are frequently modified and updated when creating software. There is a chance of losing crucial data that is essential to the project in the case of unintentional deletion, corruption, or hardware failure. 
 
-By having a system backup, you can assure that the project can be brought back to the point before the data loss, minimising downtime and any setbacks. A system backup is also a vital asset for incident response in the case of a security breach or data compromise. By reverting to an earlier backup made before the breach happened, it allows the startup restore the system to a secure condition.
+By having a system backup, you can assure that the project can be brought back to the point before the data loss, minimizing downtime and any setbacks. A system backup is also a vital asset for incident response in the case of a security breach or data compromise. By reverting to an earlier backup made before the breach happened, it allows the startup restore the system to a secure condition.
 
 ### Security
 
