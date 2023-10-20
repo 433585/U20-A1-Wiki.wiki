@@ -6,7 +6,7 @@ Remote Desktop is a tool that is used to access a PC from a remote location, thi
 ## Network monitoring software 
 ### Monitoring Traffic
 
-Network traffic monitoring assists in the detection of any malicious intrusion attempts, malware infections and unauthorized or unusual access patterns. Data loss and security breaches can be avoided by identifying these issues early.
+Network traffic monitoring assists in the detection of any malicious intrusion attempts, malware infections and unauthorized or unusual access patterns. Data loss and security breaches can be avoided by identifying these issues early. It is an essential procedure for preserving an IT infrastructure's availability and integrity.
 
 ### Backing-up and Restoring
 
