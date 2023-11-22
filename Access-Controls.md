@@ -21,7 +21,8 @@ _[Source: Role-Based Access Control](https://en.wikipedia.org/wiki/File:Role-bas
 
 Unlike Mandatory Access Control, Discretionary Access Control provides users an amount of control over their data. Data owners are able to define permissions for other users and groups. This means that users have the power to determine who has access to their resources and what can be done with them rather than pre-constructed rules.
 
-## Justification (M1)
+## Justification (M1)/Analysis (D1)
+
 
 For administrating and supporting an IT system, Mandatory Access Control (MAC) makes sense for a number of reasons. In certain scenarios, laying out specific rules and restrictions are necessary in upholding an IT system, administrators can use it to create rules and policies that specify permissions for access based on roles and clearance levels. This can help prevent potential threats due to unauthorized access. In situations where data integrity and confidentiality are critical, this level of detail is essential.
 
@@ -29,6 +30,4 @@ Role-Based Access Control (RBAC) is an access control model that can be used suc
 RBAC lowers the possibility of human mistake in access management due to the permissions for each role being pre-determined rather than assigning permissions per user. It improves overall security by reducing the possibility of granting extra privileges to the incorrect users as well as providing easier control within a large organization of important data.
 
 Discretionary Access Control (DAC) offers an alternative control model that provides the owner the ability to restrict resources and allow users certain privileges at their discretion. DAC allows the user a more customizable approach to access management wherein users are able to tailor access rights according to particular requirements, giving other people or groups varying degrees of access wherever necessary, meaning this method is very flexible. The owner is also able to transfer object ownership to other users.
-
-## Analysis (D1)
 
