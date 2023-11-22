@@ -9,3 +9,5 @@ In a company's IT system firewalls can help regulate and manage network a
 
 ![image](https://github.com/433585/U20-A1-Wiki/assets/112941899/fac25cf4-36f2-4c9c-b22a-ae1ec3f1f7e2)
 [(Source: ConceptDraw)](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.conceptdraw.com%2FHow-To-Guide%2Fvirtual-private-networks&psig=AOvVaw3j-8Qtm2f7RQnb9MfRJBx-&ust=1697906364699000&source=images&cd=vfe&opi=89978449&ved=0CAUQjB1qFwoTCKjj25-IhYIDFQAAAAAdAAAAABAJ)
+
+## Justification
