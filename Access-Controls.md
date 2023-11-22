@@ -21,7 +21,7 @@ _[Source: Role-Based Access Control](https://en.wikipedia.org/wiki/File:Role-bas
 
 Unlike Mandatory Access Control, Discretionary Access Control provides users an amount of control over their data. Data owners are able to define permissions for other users and groups. This means that users have the power to determine who has access to their resources and what can be done with them rather than pre-constructed rules.
 
-## Justification (M1)/Analysis (D1)
+## Justification (M1) / Analysis (D1)
 
 
 For administrating and supporting an IT system, Mandatory Access Control (MAC) makes sense for a number of reasons. In certain scenarios, laying out specific rules and restrictions are necessary in upholding an IT system, administrators can use it to create rules and policies that specify permissions for access based on roles and clearance levels. This can help prevent potential threats due to unauthorized access. In situations where data integrity and confidentiality are critical, this level of detail is essential.
