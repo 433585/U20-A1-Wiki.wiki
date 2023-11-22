@@ -28,5 +28,7 @@ For administrating and supporting an IT system, Mandatory Access Control (MAC) m
 Role-Based Access Control (RBAC) is an access control model that can be used successfully in managing and supporting an IT system for several reasons.
 RBAC lowers the possibility of human mistake in access management due to the permissions for each role being pre-determined rather than assigning permissions per user. It improves overall security by reducing the possibility of granting extra privileges to the incorrect users as well as providing easier control within a large organization of important data.
 
+Discretionary Access Control (DAC) offers an alternative control model that provides the owner the ability to restrict resources and allow users certain privileges at their discretion. DAC allows the user a more customizable approach to access management wherein users are able to tailor access rights according to particular requirements, giving other people or groups varying degrees of access wherever necessary, meaning this method is very flexible. The owner is also able to transfer object ownership to other users.
+
 ## Analysis (D1)
 
