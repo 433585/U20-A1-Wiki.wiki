@@ -26,6 +26,8 @@ Unlike Mandatory Access Control, Discretionary Access Control provides users an 
 
 For administrating and supporting an IT system, Mandatory Access Control (MAC) makes sense for a number of reasons. In certain scenarios, laying out specific rules and restrictions are necessary in upholding an IT system, administrators can use it to create rules and policies that specify permissions for access based on roles and clearance levels. This can help prevent potential threats due to unauthorized access. In situations where data integrity and confidentiality are critical, this level of detail is essential.
 
+_Although MAC holds it's advantages, there are also some components that can be seen as tedious. For example, administrators must adjust the access controls to reflect changes made to the deletion or archiving of old data. This will prevent unauthorized access to data that is no longer relevant._
+
 Role-Based Access Control (RBAC) is an access control model that can be used successfully in managing and supporting an IT system for several reasons.
 RBAC lowers the possibility of human mistake in access management due to the permissions for each role being pre-determined rather than assigning permissions per user. It improves overall security by reducing the possibility of granting extra privileges to the incorrect users as well as providing easier control within a large organization of important data.
 
