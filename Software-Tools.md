@@ -21,5 +21,6 @@ _Although remote desktops may provide a less location-dependent approach to mana
 
 Monitoring traffic when managing an IT system can prove very useful, It assists in spotting malicious outsiders or unauthorized access attempts so that quick action can be taken to stop security incidents. This will strengthen the systems defense and prevent against a potential data breach.
 
+_Privacy concerns can be brought about by network traffic monitoring, especially in situations where sensitive or personal data is shared. Ensuring that monitoring practices comply to any ethical principles and privacy regulations set is crucial in upholding a safe environment._
 
 
