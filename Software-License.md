@@ -4,4 +4,3 @@ An important thing for a company to consider when discussing IT system security 
 
 There are particular laws governing the usage of software in many different countries and businesses. A company's reputation may suffer, there may be fines, and legal repercussions if software licensing agreements are broken. Maintaining software license compliance is essential to effective governance and legal compliance. An organization's operational and financial stability can also be ensured by avoiding the risks related to using unlicensed software. Not only can the unanticipated expenses and legal repercussions of using this software be expensive and disruptive, but can also be unstable or contain malicious software and security flaws.
 
-## Justification
