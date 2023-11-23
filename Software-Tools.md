@@ -17,7 +17,7 @@ By having a system backup, you can assure that the project can be brought back t
 ## Justification & Analysis
 There are multiple benefits to controlling and supporting an IT system via remote desktop. For example, travel and on-site assistance expenses are decreased with the use of remote desktops. Time and resources can be saved by performing maintenance and troubleshooting remotely rather than sending a specialist to a specific site. Being able to remotely access a system will allow for a quick problem diagnosis and fix without having to wait for a technician to travel out to the site as technicians may communicate with the system directly and diagnose issues.
 
-_Although remote desktops may provide a less location-dependent approach to managing an IT system, using this method can come with some flaws. Dependence on internet access is a major disadvantage. Remote access might not be possible if the network connection is erratic or unreliable, which would hinder the ability to quickly manage or fix systems._
+_Although remote desktops may provide a less location-dependent approach to managing an IT system, using this method can come with some flaws. Dependence on internet access is a major disadvantage. Remote access might not be possible if the network connection is unstable, which would hinder the ability to quickly manage or fix systems._
 
 
 
