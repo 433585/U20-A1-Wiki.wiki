@@ -15,6 +15,8 @@ When in charge of guarding sensitive financial information, it is very important
 By having a system backup, you can assure that the project can be brought back to the point before the data loss, minimizing downtime and any setbacks. A system backup is also a vital asset for incident response in the case of a security breach or data compromise. By reverting to an earlier backup made before the breach happened, it allows the startup restore the system to a secure condition.
 
 ## Justification & Analysis
+There are numerous important benefits to controlling and supporting an IT system via remote desktop. For instance, travel and on-site assistance expenses are decreased with the use of remote desktops. Time and resources can be saved by performing maintenance and troubleshooting remotely rather than sending a specialist to a specific site. Being able to remotely access a system will allow for a quick problem diagnosis and fix without having to wait for a technician to travel out to the site as technicians may communicate with the system directly and diagnose issues.
+
 
 
 
