@@ -19,6 +19,7 @@ There are multiple benefits to controlling and supporting an IT system via remot
 
 _Although remote desktops may provide a less location-dependent approach to managing an IT system, using this method can come with some flaws. Dependence on internet access is a major disadvantage. Remote access might not be possible if the network connection is unstable, which would hinder the ability to quickly manage or fix systems._
 
+Monitoring traffic when managing an IT system can prove very useful, It assists in spotting malicious outsiders or unauthorized access attempts so that quick action can be taken to stop security incidents. This will strengthen the systems defense and prevent against a potential data breach.
 
 
 
