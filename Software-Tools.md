@@ -10,7 +10,7 @@ Network traffic monitoring assists in the detection of any malicious intrusion 
 
 ### Backing-up and Restoring
 
-When in charge of guarding sensitive financial information, it is very important to have backups in order to prevent any unforeseen events that may lead to data loss. Files are frequently modified and updated within a company's system, therefore it important to have frequent backups in order to preserve any large changes made within a time period. There is a chance of losing important company data in the case of accidental deletion, data corruption or hardware failure. 
+When in charge of guarding sensitive information, it is very important to have backups in order to prevent any unforeseen events that may lead to data loss. Files are frequently modified and updated within a company's system, therefore it important to have frequent backups in order to preserve any large changes made within a time period. There is a chance of losing important company data in the case of accidental deletion, data corruption or hardware failure. 
 
 By having a system backup, you can assure that the project can be brought back to the point before the data loss, minimizing downtime and any setbacks. A system backup is also a vital asset for incident response in the case of a security breach or data compromise. By reverting to an earlier backup made before the breach happened, it allows the startup restore the system to a secure condition.
 
