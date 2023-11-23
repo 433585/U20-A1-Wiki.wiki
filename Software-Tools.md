@@ -23,4 +23,8 @@ Monitoring traffic when managing an IT system can prove very useful, it assists 
 
 _Privacy concerns can be brought about by network traffic monitoring, especially in situations where sensitive or personal data is shared. Ensuring that monitoring practices comply to any ethical principles and privacy regulations set is crucial in upholding a safe environment._
 
+Backups are a fundamental aspect of IT systems, offering multiple benefits. Systems that have appropriate backups in place can bounce back from disastrous situations fast. Backups make it possible to restore data and systems in the event of a cyberattack or natural disaster, enabling operations to quickly continue rather than having hours of downtime and potential data loss.
+
+_A significant quantity of storage space can be required for data backups. Scalability issues may arise with increasing data, which raises storage costs and may complicate infrastructure._
+
 
