@@ -9,7 +9,7 @@ _The diagram below shows the stages of data travelling through antivirus softwar
 
 Cybercriminals may target companies that handle sensitive data. Antivirus software provides real-time defense against a variety of cyberthreats, including as focused assaults and zero-day exploits. Through identifying and blocking of suspicious behaviour or attempts to exploit weaknesses in the project, the danger of unauthorized access or data breaches is reduced.  
 
-## Justification (M1) / Analysis (D1)
+## Justification & Analysis
 Installing Antivirus software onto a system will help mitigate the risk of a virus/malware from infiltrating systems, this will need to be regularly updated and maintained to ensure the software has the most up to date systems, ensuring any new and advanced threats will be detected and blocked. This is a necessity to ensure devices remain safe, a schedule can be implemented for this action to run at pre-determined times to reduce load.
 
 _Although antivirus software can prove very necessary within a system, Antivirus software can cause significant system resource consumption, which can cause slowdowns on older or less capable computers. System performance may be impacted by ongoing background activities and real-time scanning. Lags in the network can also be caused by the method of scanning._
