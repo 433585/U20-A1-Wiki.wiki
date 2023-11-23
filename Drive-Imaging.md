@@ -12,4 +12,5 @@ _Above is a diagram illustrating how data is turned into a compressed copy._
 
 Drive images would be useful within a company's IT system as it could be necessary in the prevention of data loss due to corruption or a virus as it allows a device to be restored to it's state prior using granular data restoration, a technique that allows you to instantly recover specific files and objects from image-based backups.
 
+Although file recovery is extremely important within an IT system, having these drive images also have their disadvantages. For example, Large drive images might require a substantial amount of storage space. Storage issues might arise from storing many images or from regularly performing backups, particularly in companies with various systems under management.
  
