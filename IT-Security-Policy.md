@@ -10,6 +10,6 @@ Training  employees correctly is vital to prevent breaches of an IT computer sys
 
 ## Justification & Analysis
 
-There are several important reasons why an organisation should implement an IT security policy. It provides a basic defence against a variety of online threats by describing essential security precautions that an organisation will need to take in order to run smoothly.
+There are several important reasons why an organisation should implement an IT security policy. It provides a basic defence against a variety of online threats by describing essential security precautions that an organisation will need to take in order to run smoothly. An IT security policy also aids in the identification of possible risks, enabling active risk mitigation and lowering the possibility of security incidents that can harm the organization's reputation or cause operations to be disrupted.
 
-A false sense of security could be produced by relying only on a policy. The implementation of policies does not provide total security. A thorough security plan includes several lines of defence, such as staff awareness, regular inspections and technological protection.
+_A false sense of security could be produced by relying only on a policy. The implementation of policies does not provide total security. A thorough security plan includes several lines of defence, such as staff awareness, regular inspections and technological protection._
